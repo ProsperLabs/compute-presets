@@ -1,0 +1,7 @@
+# boxes/base: the box's own CUDA and Python 3, and uv. Nothing else. (SCHEMA.md says what each key means.)
+title: Base
+purpose: CUDA and Python 3 as the box's image has them, and uv, nothing else. A clean start for work that brings its own environment.
+class: small
+min_gpu_memory_gb: 16
+volume_gb: 100
+startup_minutes: 3

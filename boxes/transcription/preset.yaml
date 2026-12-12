@@ -1,0 +1,7 @@
+# boxes/transcription: Whisper on the GPU, as the console's Transcription boxes run it. (SCHEMA.md says what each key means.)
+title: Transcription
+purpose: ffmpeg and faster-whisper with its CUDA libraries, the same environment as the console's Transcription boxes, under /data/envs/transcription.
+class: small
+min_gpu_memory_gb: 16
+volume_gb: 100
+startup_minutes: 8

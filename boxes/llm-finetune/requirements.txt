@@ -1,0 +1,16 @@
+# boxes/llm-finetune: PyTorch with CUDA 13.2 from PyTorch's own index, the rest from PyPI. Every version pinned: a change
+# is a pull request, checked by the console before it is offered. flash-attn is left out: see README.md.
+--extra-index-url https://download.pytorch.org/whl/cu132
+--prefer-binary
+torch==2.15.0+cu132
+transformers==5.24.1
+peft==0.22.0
+bitsandbytes==0.50.2
+accelerate==1.16.0
+datasets==5.2.0
+safetensors==0.8.0
+tokenizers==0.23.3
+huggingface_hub==2.6.0
+hf-xet==1.8.0
+sentencepiece==0.2.3
+numpy==2.5.5

@@ -1,0 +1,8 @@
+# boxes/pytorch: PyTorch with CUDA 13.2 from PyTorch's own index, the rest from PyPI. Every version pinned: a change is a
+# pull request, checked by the console before it is offered.
+--extra-index-url https://download.pytorch.org/whl/cu132
+--prefer-binary
+torch==2.15.0+cu132
+torchvision==0.29.2+cu132
+numpy==2.5.5
+pillow==13.0.0

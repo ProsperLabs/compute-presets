@@ -1,0 +1,8 @@
+# boxes/pytorch: PyTorch on the GPU, in an environment of its own under /data/envs. (SCHEMA.md says what each key means.)
+title: PyTorch
+purpose: PyTorch 2.15 with CUDA 13.2, torchvision and NumPy, in a virtual environment of its own under /data/envs/pytorch.
+class: small
+# CUDA 13 does not run on a V100 (Volta): at least 24 GB leaves the console's V100 boxes out.
+min_gpu_memory_gb: 24
+volume_gb: 100
+startup_minutes: 10

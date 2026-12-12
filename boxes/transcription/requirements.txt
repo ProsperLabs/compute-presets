@@ -1,0 +1,29 @@
+# boxes/transcription: the Prosperlabs console's Transcription box, package for package (BOX_PACKAGES in the console's
+# lib/server/minutes/recordings.ts): the set that worked on a real box on 7 December 2026 (1V100.4V, the image
+# 24.04.cuda12.9-v100, Python 3.12, driver 580). Change a version only after a run on a real box.
+faster-whisper==1.2.1
+ctranslate2==4.9.2
+nvidia-cublas-cu12==12.9.3.13
+nvidia-cuda-nvrtc-cu12==12.9.86
+nvidia-cudnn-cu12==9.29.0.40
+huggingface_hub==2.6.0
+hf-xet==1.8.0
+tokenizers==0.23.3
+av==19.0.2
+onnxruntime==1.32.0
+numpy==2.5.5
+anyio==4.16.0
+click==8.5.1
+filelock==4.3.3
+flatbuffers==25.12.19
+fsspec==2026.9.0
+h11==0.16.0
+httpcore2==2.18.1
+httpx2==2.18.1
+idna==3.21
+packaging==26.4
+protobuf==7.36.2
+PyYAML==6.0.4
+tqdm==4.70.1
+truststore==0.10.5
+typing_extensions==4.16.0

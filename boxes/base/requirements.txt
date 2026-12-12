@@ -1,0 +1,2 @@
+# boxes/base: uv, in a virtual environment of its own (setup.sh). Every version pinned: a change is a pull request.
+uv==0.13.10

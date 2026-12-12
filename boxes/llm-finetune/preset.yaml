@@ -1,0 +1,7 @@
+# boxes/llm-finetune: fine-tuning language models with LoRA and QLoRA. (SCHEMA.md says what each key means.)
+title: LLM fine-tuning
+purpose: PyTorch 2.15 with CUDA 13.2, transformers, peft, bitsandbytes, accelerate and datasets, for LoRA and QLoRA fine-tuning, under /data/envs/llm-finetune.
+class: medium
+min_gpu_memory_gb: 40
+volume_gb: 100
+startup_minutes: 15
