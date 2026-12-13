@@ -1,0 +1,22 @@
+# tools/example-own: the placeholder questionnaire on a droplet of its own, to try the console's own droplets and their
+# cap (R146). It is offered once merged, and runs only when an administrator starts it in the console, which makes the
+# droplet after its own Confirm first and within the cap.
+title: Example on its own droplet
+purpose: The placeholder questionnaire on a small droplet of its own, to try the console's own droplets and their cap.
+# The reviewed questionnaire image (apps/questionnaire in the platform's repository), by its digest alone.
+image: ghcr.io/prosperlabs/questionnaire@sha256:c7a344bba652f78f8d87704b2592b7fd241d37fed1fcf236565ef22e70817333
+port: 8080
+health: /healthz
+cpu: 0.25
+memory_mb: 128
+volume: /data
+read_only_root: true
+visibility: public
+host: own
+size: s-1vcpu-1gb
+data_class: P1
+keeping: The answers stay on the tool's own volume until an administrator removes the tool.
+backups: None. The droplet keeps no copy, so export the answers from the tool's page before removing it.
+privacy: A placeholder. The answers are read by the administrators of Prosperlabs only and removed with the tool.
+closes: 2027-06-30
+intro: A placeholder questionnaire. Please give no personal information.
