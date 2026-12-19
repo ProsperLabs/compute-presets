@@ -1,0 +1,4 @@
+# One question a line, as the console's questionnaire form takes them (SCHEMA.md, tool.yaml).
+choice*: Which part did you try? | The questionnaire | The console | Both
+scale*: How clear was it? | Not clear | Very clear
+long text: Anything else you would like to tell us?

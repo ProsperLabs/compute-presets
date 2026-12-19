@@ -12,12 +12,14 @@ boxes/<name>/preset.yaml        what it is for, its machine class and least GPU 
 boxes/<name>/setup.sh           its set-up: bash, run as root on the box after the console's own start-up script
 boxes/<name>/requirements.txt   its pinned packages (or environment.yml, for conda)
 boxes/<name>/README.md          optional: how to use it
-tools/                          hosted tools on DigitalOcean: empty until slice P2 (tools/README.md)
-SCHEMA.md                       preset.yaml, key by key
+tools/<name>/tool.yaml          a hosted tool on DigitalOcean: its image by digest, limits, host, data class (tools/README.md)
+SCHEMA.md                       preset.yaml and tool.yaml, key by key
 ```
 
 The first presets: `base` (CUDA, Python and uv, nothing else), `pytorch`, `llm-finetune` and `transcription` (the
 console's Transcription boxes' environment).
+The first tool preset, `example-questionnaire`, is a placeholder questionnaire on the shared tools host. `example-own` is
+the same questionnaire on a small droplet of its own, to try the console's own droplets and their cap.
 
 ## How a version reaches a box
 
