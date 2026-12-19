@@ -95,3 +95,8 @@ repository (`developer.download.nvidia.com`), conda-forge's channel (`conda.anac
 A box costs Verda's price an hour for its machine while it runs, and its data volume's storage, paid from the member's
 compute grant in euros. A preset changes neither; its `startup_minutes` are time the box runs, and costs, before the work
 starts.
+
+## Licence
+
+The presets are licensed under the Apache License, Version 2.0: see [LICENSE](LICENSE). A contribution merged into
+`main` is licensed under the same terms.
