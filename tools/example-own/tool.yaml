@@ -8,7 +8,7 @@ image: ghcr.io/prosperlabs/questionnaire@sha256:c7a344bba652f78f8d87704b2592b7fd
 port: 8080
 health: /healthz
 cpu: 0.25
-memory_mb: 128
+memory_mb: 256
 volume: /data
 read_only_root: true
 visibility: public
