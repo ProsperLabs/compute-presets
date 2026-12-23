@@ -1,0 +1,20 @@
+# tools/reader-study-example: an example of a reader study, to try things on. Its server draws the pictures itself, and its readers
+# are made up. It runs on the shared tools host, and the console can make it anew at any time.
+title: Reader study, an example
+purpose: An example of a study by invitation. Its scans are drawings, and its readers are made up.
+# The same reviewed image as tools/reader-study, version 0.1.0, by its digest alone.
+image: ghcr.io/prosperlabs/reader-study@sha256:961418dd35a9d3442c89b59c8643b1fc7fa2f8761bc8902e58e3f6054e41ad0d
+port: 8080
+health: /healthz
+cpu: 0.5
+memory_mb: 256
+volume: /data
+read_only_root: true
+visibility: sign-in
+host: shared
+data_class: P4
+keeping: Kept until an administrator begins the example again, or deletes it. Nobody's answers are in it.
+backups: None. The console makes the example anew.
+secrets: [STUDY_TEAM_KEYS]
+# In settings.env the console puts these in the place of the words in braces, for each study its own.
+fill_in: [address, name]
