@@ -86,6 +86,7 @@ keeps for itself (`www`, `console`, `mail`, `staging` and the others it protects
 | `keeping` | yes | How long its data is kept, one line of at most 300 characters: shown on the tool's page |
 | `backups` | yes | How its data is backed up, or that it is not, one line of at most 300 characters: shown on the tool's page |
 | `secrets` | no | The names of its secret settings, as `[API_TOKEN, SMTP_PASSWORD]`: at most 10, in capitals, digits and `_`. Only the names: an administrator enters each value in the console at the first start, and the console keeps it sealed |
+| `fill_in` | no | A list of `address` and `name`: where `settings.env` has `{address}` or `{name}`, the console puts the tool's own address (`<name>.prosperlabs.ai`) or its name, so that one preset serves several tools. Left out, nothing is filled in |
 | `privacy` | for a questionnaire | Its privacy line, shown to whoever answers, at most 1000 characters |
 | `closes` | for a questionnaire | The last day it accepts answers, as `2027-06-30`: today or later, within three years. After that day the console offers this version no more |
 | `intro` | no | A questionnaire's introduction, at most 2000 characters |
@@ -96,7 +97,8 @@ Any other key is refused. The tools host sets `ADMIN_TOKEN`, `DATA_DIR`, `HOST`,
 ## Beside it
 
 - `settings.env`: optional, its settings that are not secret, one `NAME=value` a line (`#` starts a comment), at most
-  40. Anyone can read them here, so a value that looks like a secret is refused.
+  40. Anyone can read them here, so a value that looks like a secret is refused. With `fill_in`, `{address}` and `{name}` stand
+  for the tool's own.
 - `questions.txt`: for a questionnaire run on the reviewed questionnaire image, its questions one a line, as the
   console's questionnaire form takes them: `text:`, `long text:`, `choice:`, `choices:` or `scale:` (`scale 0-10:`),
   with `*` after the kind for a question that must be answered, and options after `|`. With it, `privacy` and `closes`

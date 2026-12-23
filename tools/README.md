@@ -16,6 +16,8 @@ at its own address, `<name>.prosperlabs.ai` (decisions R145 and R146). Each is a
    only when its health path answers.
 4. **A merged update** of a running tool, a new digest or new limits, is applied by the console once its checks pass.
    The version before it is kept, and an administrator can roll back to it with one click. Both are in the audit log.
+   The server of a reader study is the exception: it keeps its version until an administrator lets the new one in on the
+   study's own page.
 
 ## Where it runs
 

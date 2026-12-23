@@ -1,0 +1,24 @@
+# tools/reader-study: the server of one reader study, by invitation. One recipe serves every study: the console gives each its own
+# address and its own key. This repository is public, and so is every tool's address (each certificate is listed in public
+# logs), so nothing here says what a study asks or how it is set up: a reader could look here.
+# P4 for now: a study in review shows stand-ins for its scans, and its answers are the team's own. It becomes P3 by a change
+# here, once the privacy officer has said that this tool may hold readers' answers, and that is recorded in the console.
+title: Reader study
+purpose: A study by invitation, run by a Prosperlabs research team. Open it with the link in your invitation.
+# The reviewed image of ProsperLabs/reader-study, version 0.1.0, by its digest alone.
+image: ghcr.io/prosperlabs/reader-study@sha256:961418dd35a9d3442c89b59c8643b1fc7fa2f8761bc8902e58e3f6054e41ad0d
+port: 8080
+health: /healthz
+cpu: 0.5
+memory_mb: 256
+volume: /data
+read_only_root: true
+visibility: sign-in
+host: own
+size: s-1vcpu-1gb
+data_class: P4
+keeping: Answers are kept under random numbers until the study is ended. Then the tool and its droplet are deleted.
+backups: Each hour the console keeps a sealed copy of everything but the scans, which it cannot open. The scans are on the study team's own computer.
+secrets: [STUDY_TEAM_KEYS, STUDY_COPY_FOR]
+# In settings.env the console puts these in the place of the words in braces, for each study its own.
+fill_in: [address]
