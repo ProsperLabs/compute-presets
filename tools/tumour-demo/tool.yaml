@@ -2,8 +2,8 @@
 # is public, so that code can never stand here.
 title: Tumour demo
 purpose: Three public MRI scans on which you point at a tumour and see how specialists and three models outline it, and a page that outlines your own scan on your own computer.
-# The reviewed image of ProsperLabs/tumour-demo, by its digest alone.
-image: ghcr.io/prosperlabs/tumour-demo@sha256:c7256255e7731b0cdcdc40a7cd00c0fadb1ace3cbcae2e6f7d58a5c45acbadbf
+# The reviewed image of ProsperLabs/tumour-demo, version 0.1.1, by its digest alone.
+image: ghcr.io/prosperlabs/tumour-demo@sha256:7553b95dd73136cd7e9fafc929b78c6142917f479081f563e2f0e0cd8cc6273e
 port: 8080
 health: /healthz
 cpu: 0.5
