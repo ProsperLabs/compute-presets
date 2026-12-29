@@ -2,8 +2,8 @@
 # are made up. It runs on the shared tools host, and the console can make it anew at any time.
 title: Reader study, an example
 purpose: An example of a study by invitation. Its scans are drawings, and its readers are made up.
-# The same reviewed image as tools/reader-study, version 0.1.0, by its digest alone.
-image: ghcr.io/prosperlabs/reader-study@sha256:961418dd35a9d3442c89b59c8643b1fc7fa2f8761bc8902e58e3f6054e41ad0d
+# The same reviewed image as tools/reader-study, version 0.3.0, by its digest alone.
+image: ghcr.io/prosperlabs/reader-study@sha256:72c7d04a4518c17fdf8eeaa7bcdf17efc2f36ec0304721cf465a2a627d874f9d
 port: 8080
 health: /healthz
 cpu: 0.5
