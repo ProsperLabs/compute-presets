@@ -1,0 +1,19 @@
+# tools/tumour-demo: a live demonstration of how computers outline a vestibular schwannoma, on public MRI scans. Not a medical device. For members, with the code that the console makes (DEMO_CODE). This repository
+# is public, so that code can never stand here.
+title: Tumour demo
+purpose: Three public MRI scans on which you point at a tumour and see how specialists and three models outline it, and a page that outlines your own scan on your own computer.
+# The reviewed image of ProsperLabs/tumour-demo, by its digest alone.
+image: ghcr.io/prosperlabs/tumour-demo@sha256:c7256255e7731b0cdcdc40a7cd00c0fadb1ace3cbcae2e6f7d58a5c45acbadbf
+port: 8080
+health: /healthz
+cpu: 0.5
+memory_mb: 256
+volume: /data
+read_only_root: true
+visibility: sign-in
+host: own
+size: s-1vcpu-1gb
+data_class: P4
+keeping: Nothing of a visitor is kept, and a scan of their own never leaves their computer. The scans that it shows are public and lie in its image.
+backups: None, for it keeps nothing.
+secrets: [DEMO_CODE]
