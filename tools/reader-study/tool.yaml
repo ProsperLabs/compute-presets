@@ -5,8 +5,8 @@
 # here, once the privacy officer has said that this tool may hold readers' answers, and that is recorded in the console.
 title: Reader study
 purpose: A study by invitation, run by a Prosperlabs research team. Open it with the link in your invitation.
-# The reviewed image of ProsperLabs/reader-study, version 0.4.0, by its digest alone.
-image: ghcr.io/prosperlabs/reader-study@sha256:9991056a178b29a36a3d27d877ebfd5e84c0ce5d7974deeec3a0f8327a89c6b4
+# The reviewed image of ProsperLabs/reader-study, version 0.5.0, by its digest alone.
+image: ghcr.io/prosperlabs/reader-study@sha256:cf6bc5bb207d95901fe7fed387a5a598a6050082949a3a651f422d7bb4a8f7fe
 port: 8080
 health: /healthz
 cpu: 0.5
